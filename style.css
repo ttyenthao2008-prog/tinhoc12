@@ -1,0 +1,127 @@
+:root {
+            --primary-gold: #b8860b;
+            --bg-color: #fff9f0; /* Màu nền hơi kem nhẹ theo ảnh */
+            --text-color: #333;
+            --box-bg: #f5e6cc; /* Màu các ô placeholder */
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif; /* Font có chân tạo cảm giác hoài niệm */
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            border: 2px solid #ddd;
+            padding: 40px;
+            background: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Tiêu đề chính */
+        .header-title {
+            text-align: center;
+            color: var(--primary-gold);
+            font-size: 2.2rem;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+
+        .intro-text {
+            text-align: center;
+            font-style: italic;
+            margin-bottom: 50px;
+            padding: 0 20px;
+        }
+
+        /* Bố cục các mục */
+        .section {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            gap: 30px;
+        }
+
+        .section.reverse {
+            flex-direction: row-reverse;
+        }
+
+        /* Ô vuông thay thế Video/Audio */
+        .media-placeholder {
+            flex: 0 0 250px;
+            height: 150px;
+            background-color: var(--box-bg);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+
+        .content-box {
+            flex: 1;
+        }
+
+        .content-box h2 {
+            margin-top: 0;
+            font-size: 1.5rem;
+            color: #000;
+        }
+
+        .content-box p {
+            font-style: italic;
+            font-size: 0.95rem;
+            text-align: justify;
+        }
+
+        /* Footer */
+        .footer {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 0.85rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+        }
+
+        .footer-info p {
+            margin: 5px 0;
+        }
+
+        .logo-school {
+            width: 80px;
+            height: 80px;
+            background: #eee; /* Thay bằng link ảnh logo nếu có */
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid #cc0000;
+            color: #cc0000;
+            font-weight: bold;
+            font-size: 0.6rem;
+            text-align: center;
+        }
+
+        /* Responsive cho điện thoại */
+        @media (max-width: 600px) {
+            .section, .section.reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+            .media-placeholder {
+                width: 100%;
+                flex: none;
+            }
+        }
